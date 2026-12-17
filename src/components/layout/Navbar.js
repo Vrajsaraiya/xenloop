@@ -6,9 +6,9 @@ import Link from "next/link";
 
 const navigationLinks = [
   { label: "Home", href: "/" },
-  { label: "About", href: "/#about" },
   { label: "Features", href: "/#features" },
-  { label: "Contact", href: "/#contact" },
+  { label: "How it works", href: "/#how-it-works" },
+  { label: "About", href: "/#about" },
 ];
 
 export default function Navbar() {
@@ -20,20 +20,23 @@ export default function Navbar() {
         className="mx-auto flex h-[76px] max-w-7xl items-center justify-between px-5 sm:px-8 lg:px-10"
         aria-label="Main navigation"
       >
+        {/* Brand */}
         <Link
           href="/"
           className="flex items-center gap-2.5"
           aria-label="XenLoop home"
           onClick={() => setMenuOpen(false)}
         >
-          <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-slate-950 text-lg font-bold text-white">
+          <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-indigo-600 text-lg font-bold text-white shadow-sm">
             X
           </span>
+
           <span className="text-[21px] font-bold tracking-tight text-slate-950">
             Xen<span className="text-indigo-600">Loop</span>
           </span>
         </Link>
 
+        {/* Desktop Navigation */}
         <div className="hidden items-center gap-8 md:flex">
           {navigationLinks.map((link) => (
             <Link
@@ -46,6 +49,7 @@ export default function Navbar() {
           ))}
         </div>
 
+        {/* Desktop Actions */}
         <div className="hidden items-center gap-3 md:flex">
           <Link
             href="/login"
@@ -53,19 +57,24 @@ export default function Navbar() {
           >
             Log in
           </Link>
+
           <Link
             href="/signup"
             className="inline-flex items-center gap-2 rounded-lg bg-indigo-600 px-5 py-3 text-sm font-semibold text-white shadow-sm transition hover:-translate-y-0.5 hover:bg-indigo-700"
           >
-            Get started <span aria-hidden="true">→</span>
+            Get started
+            <span aria-hidden="true">→</span>
           </Link>
         </div>
 
+        {/* Mobile Menu Button */}
         <button
           type="button"
           onClick={() => setMenuOpen(!menuOpen)}
           className="flex h-10 w-10 items-center justify-center rounded-lg border border-slate-200 text-slate-700 md:hidden"
-          aria-label={menuOpen ? "Close navigation menu" : "Open navigation menu"}
+          aria-label={
+            menuOpen ? "Close navigation menu" : "Open navigation menu"
+          }
           aria-expanded={menuOpen}
           aria-controls="mobile-navigation"
         >
@@ -77,6 +86,7 @@ export default function Navbar() {
         </button>
       </nav>
 
+      {/* Mobile Navigation */}
       {menuOpen && (
         <div
           id="mobile-navigation"
@@ -102,6 +112,7 @@ export default function Navbar() {
               >
                 Log in
               </Link>
+
               <Link
                 href="/signup"
                 onClick={() => setMenuOpen(false)}

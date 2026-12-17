@@ -14,10 +14,11 @@ const geistMono = Geist_Mono({
 
 export const metadata = {
   title: {
-    default: "XenLoop",
+    default: "XenLoop | SaaS Subscription Management",
     template: "%s | XenLoop",
   },
-  description: "Welcome to XenLoop.",
+  description:
+    "Manage software subscriptions, monitor recurring expenses, and stay informed about upcoming renewals with XenLoop.",
 };
 
 export default function RootLayout({ children }) {
