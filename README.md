@@ -1,50 +1,51 @@
 # XenLoop
 
-**A Modern and Responsive Web Application Interface**
+**A Smarter Way to Manage Subscriptions and Recurring Expenses**
 
-XenLoop is a frontend web application developed using Next.js and Tailwind CSS. This project establishes the initial application structure, reusable layouts, responsive user interfaces, and a consistent design system.
+XenLoop is a SaaS spend and subscription management platform designed to help users organize software subscriptions, monitor recurring expenses, and stay informed about upcoming renewals.
+
+This repository contains the initial frontend implementation developed as part of the MERN Stack Web Development internship at BrainyBeam InfoTech Pvt. Ltd.
 
 ## Project Overview
 
-The current implementation focuses on the frontend foundation and the following development requirements:
+The objective of XenLoop is to provide a centralized platform for subscription visibility, recurring expense monitoring, and renewal management.
 
-- Next.js project initialization and configuration.
-- Tailwind CSS design system implementation.
-- Marketing homepage development.
-- Login interface development.
-- Signup interface development.
+The current development milestone focuses on building the web frontend, including the marketing homepage, authentication interfaces, reusable layouts, and responsive design system.
+
+## Implemented Features – Task 1
+
+### Marketing Homepage
+- Responsive navigation bar.
+- Product introduction and landing page sections.
+- Subscription management feature highlights.
+- How-it-works section.
+- Illustrative dashboard preview.
+- Call-to-action sections.
+
+### Authentication Interfaces
+- Login page with email and password fields.
+- Signup page with user information fields.
+- Password visibility controls.
+- Basic client-side form validation.
+- Navigation between login and signup pages.
+
+### UI and Design
+- Responsive layouts.
+- Consistent color palette and typography.
+- Reusable Navbar and Footer components.
+- Tailwind CSS styling.
+- Interactive UI elements.
 
 ## Technology Stack
 
 | Technology | Purpose |
 |---|---|
-| Next.js 16 | React framework and application routing |
-| React | Component-based user interface development |
-| JavaScript | Application logic |
-| Tailwind CSS | Styling and responsive layouts |
-| ESLint | Code quality and consistency |
-| Geist | Application typography |
-
-## Key Features
-
-### 1. Marketing Homepage
-- Structured landing page layout.
-- Responsive navigation bar.
-- Dedicated content sections.
-- Clear navigation and call-to-action elements.
-
-### 2. Authentication Interfaces
-- Login interface with email and password fields.
-- Signup interface with user information fields.
-- Password visibility controls.
-- Basic client-side password validation.
-- Navigation between login and signup screens.
-
-### 3. Design System
-- Consistent color palette and typography.
-- Reusable styling patterns.
-- Responsive layouts.
-- Interactive states and accessibility considerations.
+| Next.js 16 | React framework and routing |
+| React | User interface development |
+| JavaScript ES6+ | Application logic |
+| Tailwind CSS | Styling and responsive design |
+| ESLint | Code quality |
+| Geist | Typography |
 
 ## Project Structure
 
@@ -55,9 +56,7 @@ xenloop/
 │   ├── app/
 │   │   ├── (auth)/
 │   │   │   ├── login/
-│   │   │   │   └── page.js
 │   │   │   ├── signup/
-│   │   │   │   └── page.js
 │   │   │   └── layout.js
 │   │   ├── (marketing)/
 │   │   │   ├── page.js
@@ -70,18 +69,15 @@ xenloop/
 │   │       └── Footer.js
 │   └── lib/
 ├── package.json
-├── eslint.config.mjs
-├── next.config.mjs
-├── jsconfig.json
 └── README.md
 ```
 
 ## Getting Started
 
 ### Prerequisites
-
 - Node.js
 - npm
+- Git
 
 ### Installation
 
@@ -109,16 +105,16 @@ npm install
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) in your browser.
+Open http://localhost:3000 in your browser.
 
 ## Available Scripts
 
 | Command | Description |
 |---|---|
 | `npm run dev` | Starts the development server |
-| `npm run build` | Generates an optimized production build |
+| `npm run build` | Creates a production build |
 | `npm run start` | Runs the production application |
-| `npm run lint` | Executes ESLint checks |
+| `npm run lint` | Runs ESLint checks |
 
 ## Application Routes
 
@@ -128,28 +124,24 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 | `/login` | Login interface |
 | `/signup` | Signup interface |
 
-## Project Validation
-
-The following validation checks have been completed successfully:
-
-- ESLint checks.
-- Next.js production compilation.
-- Static page generation.
-- Production build verification.
-
 ## Implementation Scope
 
-The current project covers the initial frontend development requirements. The login and signup interfaces include client-side interactions and basic validation.
+This milestone covers the initial frontend implementation.
 
-Backend integration, user authentication, and account registration functionality are outside the current implementation scope.
+- Authentication interfaces are frontend-only.
+- Backend authentication and JWT integration are not implemented.
+- MongoDB integration is not implemented.
+- Dashboard subscription information is illustrative.
+- Push notifications, renewal alerts, and AI-powered features are planned product capabilities and are not implemented in this milestone.
 
 ## Project Details
 
-- **Project Name:** XenLoop
-- **Assignment:** Task 1
+- **Project:** XenLoop
+- **Task:** Task 1 – Frontend Development
 - **Organization:** BrainyBeam InfoTech Pvt. Ltd.
-- **Development Area:** Frontend Web Development
+- **Domain:** MERN Stack Web Development
+- **GitHub:** https://github.com/Vrajsaraiya/xenloop
 
 ---
 
-**Status:** Initial frontend implementation completed.
+**Status:** Task 1 – Initial frontend implementation.
